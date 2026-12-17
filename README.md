@@ -1,5 +1,7 @@
 # EverMind AI — Integrations
 
+> **Connecting Codex to EverOS 2.0 (EverOS2.0)?** For Cloud 2.0 Preview, use the [official Codex setup guide](https://github.com/EverMind-AI/everos2-plugins/blob/main/CONNECT.md) and the `everos@everos2` plugin. Sign in and approve in your browser. Keep existing integrations intact.
+
 Official host and workflow integrations for
 [EverOS](https://github.com/EverMind-AI/EverOS), the md-first memory framework.
 They connect agents and applications to persistent, cross-session memory —
