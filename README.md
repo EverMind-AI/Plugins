@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This repository has moved to [EverMind-AI/EverOS/tree/main/plugins](https://github.com/EverMind-AI/EverOS/tree/main/plugins).**
+>
+> All official EverOS plugins (`claude-code`, `codex`, `openclaw`, `hermes`, `dsh`, `dify`, `dify_cloud`, `antigravity`, `agent-plugin`, `codex-directory`, and `mcp`) are now maintained in the main `EverMind-AI/EverOS` monorepo. Please open new issues and pull requests in [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS/issues). This repository is kept read-only for historical links and existing installs.
+
 # EverMind AI — Integrations
 
 > **Connecting Codex to EverOS 2.0 (EverOS2.0)?** For Cloud 2.0 Preview, use the [official Codex setup guide](https://github.com/EverMind-AI/everos2-plugins/blob/main/CONNECT.md) and the `everos@everos2` plugin. Sign in and approve in your browser. Keep existing integrations intact.
